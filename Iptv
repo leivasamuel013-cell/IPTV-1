@@ -11,3 +11,5 @@ https://2.ftlly.com/dsports/mono.m3u8?token=e300b082da853512b91a15a055bbb5670c78
 https://6.ftlly.com/foxsports/mono.m3u8?token=f1e20308d434ca727d894164c590a37ad8e07495-a-1796061635-1796043635
 #EXTINF:-1 group-title="deporte",DSports+
 https://6.ftlly.com/dsportsplus/mono.m3u8?token=cf77f310ebaab79f093a673c36c5815bf3f6b1b7-7c-1796063197-1796045197
+#EXTINF:-1 group-title="deporte",DSports op2
+https://1.ftlly.com/dsports/mono.m3u8?token=8cbd7e3647362202d2d804f64e011f0999c86d76-f8-1796065729-1796047729
