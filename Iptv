@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 group-title="deporte",ESPN 3
+https://4.ftlly.com/espn3/mono.m3u8?token=d6ef17ef1624e72548d3b4876cd424bae680b910-ea-1796060643-1796042643
+#EXTINF:-1 group-title="deporte",ESPN 3 2 op
+https://14.ftlly.com/espn3/mono.m3u8?token=01262b8434a3290752d771795f1974a2811423cb-e3-1796060739-1796042739
+#EXTINF:-1 group-title="deporte",ESPN 3 op 3
+https://11.ftlly.com/espn3/mono.m3u8?token=a6c278cc3ac9407fb81c68d2000d0ba6ed862933-c0-1796061498-1796043498
+#EXTINF:-1 group-title="deporte",DSports
+https://2.ftlly.com/dsports/mono.m3u8?token=e300b082da853512b91a15a055bbb5670c786327-10-1796061548-1796043548
+#EXTINF:-1 group-title="deporte",Fox Sports
+https://6.ftlly.com/foxsports/mono.m3u8?token=f1e20308d434ca727d894164c590a37ad8e07495-a-1796061635-1796043635
+#EXTINF:-1 group-title="deporte",DSports+
+https://6.ftlly.com/dsportsplus/mono.m3u8?token=cf77f310ebaab79f093a673c36c5815bf3f6b1b7-7c-1796063197-1796045197
